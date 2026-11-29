@@ -7,7 +7,8 @@
     "start": "はじめから",
     "continue": "続きから",
     "settings": "設定",
-    "yakuDex": "役図鑑"
+    "yakuDex": "役図鑑",
+    "language": "Language"
   },
   "settings": {
     "title": "設定",

@@ -28,13 +28,13 @@ const throwingStore = {
 describe('settings storage', () => {
   it('初期値は ドイツ語・補助表示オン', () => {
     expect(loadSettings(memoryStore())).toEqual(DEFAULT_SETTINGS);
-    expect(DEFAULT_SETTINGS.lang).toBe('de');
+    expect(DEFAULT_SETTINGS.lang).toBe('ja');
     expect(DEFAULT_SETTINGS.tileHints).toBe(true);
   });
 
   it('保存して読み戻せる', () => {
     const store = memoryStore();
-    const s = { ...DEFAULT_SETTINGS, lang: 'ja' as const, tileHints: false };
+    const s = { ...DEFAULT_SETTINGS, lang: 'de' as const, tileHints: false };
     expect(saveSettings(s, store)).toBe(true);
     expect(loadSettings(store)).toEqual(s);
   });

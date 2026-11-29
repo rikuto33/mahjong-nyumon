@@ -7,7 +7,8 @@
     "start": "Von vorne beginnen",
     "continue": "Weitermachen",
     "settings": "Einstellungen",
-    "yakuDex": "Yaku-Verzeichnis"
+    "yakuDex": "Yaku-Verzeichnis",
+    "language": "Language"
   },
   "settings": {
     "title": "Einstellungen",

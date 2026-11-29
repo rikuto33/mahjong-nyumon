@@ -3,7 +3,7 @@ import ja from './ja.json';
 
 export type Lang = 'de' | 'ja';
 export const LANGS: readonly Lang[] = ['de', 'ja'];
-export const DEFAULT_LANG: Lang = 'de';
+export const DEFAULT_LANG: Lang = 'ja';
 
 type Dict = { [key: string]: string | Dict };
 
