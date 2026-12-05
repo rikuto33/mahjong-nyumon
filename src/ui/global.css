@@ -118,9 +118,22 @@ button {
 }
 
 .title-lang .segmented button {
-  min-width: 96px;
-  padding: 8px 14px;
+  min-width: 88px;
+  padding: 8px 12px;
   font-size: 1rem;
+}
+
+@media (max-width: 480px) {
+  .title-lang {
+    left: 16px;
+    justify-content: flex-end;
+  }
+  .title-lang-label {
+    display: none;
+  }
+  .title-lang .segmented button {
+    min-width: 0;
+  }
 }
 
 .app-title {

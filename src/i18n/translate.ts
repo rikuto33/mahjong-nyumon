@@ -1,8 +1,9 @@
 import de from './de.json';
 import ja from './ja.json';
+import uk from './uk.json';
 
-export type Lang = 'de' | 'ja';
-export const LANGS: readonly Lang[] = ['de', 'ja'];
+export type Lang = 'de' | 'ja' | 'uk';
+export const LANGS: readonly Lang[] = ['de', 'ja', 'uk'];
 export const DEFAULT_LANG: Lang = 'ja';
 
 type Dict = { [key: string]: string | Dict };
@@ -14,7 +15,7 @@ type Paths<T> = {
 
 export type MessageKey = Paths<typeof de>;
 
-const dicts: Record<Lang, Dict> = { de, ja };
+const dicts: Record<Lang, Dict> = { de, ja, uk };
 
 function lookup(dict: Dict, key: string): string | undefined {
   let node: string | Dict | undefined = dict;
