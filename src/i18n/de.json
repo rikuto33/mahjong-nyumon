@@ -112,10 +112,7 @@
     "play": "Mitspielen",
     "playDesc": "Spiele ein Spiel am echten Tisch mit. Du tippst nur, was angezeigt wird.",
     "scenarios": "Szenarien",
-    "scenariosDesc": "Vier Spiele am Tisch. Du entscheidest selbst, was du ablegst, und bekommst die Gedanken dazu erklärt.",
-    "chooseNext": "Wie möchtest du weitermachen?",
-    "toGuided": "Zur Übung",
-    "toPractice": "Zu den Kontrollfragen"
+    "scenariosDesc": "Vier Spiele am Tisch. Du entscheidest selbst, was du ablegst, und bekommst die Gedanken dazu erklärt."
   },
   "actions": {
     "pon": "Pon",
