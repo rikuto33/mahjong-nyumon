@@ -10,24 +10,26 @@ export function Stage10Tour({ onDone, onNext }: { onDone: () => void; onNext: ()
   const [step, setStep] = useState(0);
   const finished = step >= STAGE10_TOUR.length;
   const cur = STAGE10_TOUR[Math.min(step, STAGE10_TOUR.length - 1)];
+  const overlay = (
+    <div className="tour-box" aria-live="polite">
+      {step === 0 && <p className="muted">{t('finale.tour.intro')}</p>}
+      <p>{finished ? t('finale.tour.finished') : t(`finale.tour.${cur.id}` as MessageKey)}</p>
+      <div className="button-row">
+        {finished ? (
+          <button className="btn btn-primary" onClick={onNext}>
+            {t('common.next')}
+          </button>
+        ) : (
+          <button className="btn btn-primary" onClick={() => setStep(step + 1)}>
+            {t('common.next')}
+          </button>
+        )}
+      </div>
+    </div>
+  );
   return (
     <div className={finished ? '' : `tour tour-${cur.target}`}>
-      <TableScreen onBack={onDone} />
-      <div className="tour-box" aria-live="polite">
-        {step === 0 && <p className="muted">{t('finale.tour.intro')}</p>}
-        <p>{finished ? t('finale.tour.finished') : t(`finale.tour.${cur.id}` as MessageKey)}</p>
-        <div className="button-row">
-          {finished ? (
-            <button className="btn btn-primary" onClick={onNext}>
-              {t('common.next')}
-            </button>
-          ) : (
-            <button className="btn btn-primary" onClick={() => setStep(step + 1)}>
-              {t('common.next')}
-            </button>
-          )}
-        </div>
-      </div>
+      <TableScreen onBack={onDone} overlay={overlay} />
     </div>
   );
 }

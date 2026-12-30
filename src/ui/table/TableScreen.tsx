@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { Tile as TileCode } from '../../engine/tile';
 import { useI18n } from '../../i18n/I18nContext';
 import type { MessageKey } from '../../i18n/translate';
@@ -60,7 +60,7 @@ function Seat({ seat, position }: { seat: SeatView; position: 0 | 1 | 2 | 3 }) {
   );
 }
 
-export function TableScreen({ onBack }: { onBack: () => void }) {
+export function TableScreen({ onBack, overlay }: { onBack: () => void; overlay?: ReactNode }) {
   const { t } = useI18n();
   const table = DEMO_TABLE;
   const [hand, setHand] = useState<TileCode[]>(table.myHand);
@@ -113,6 +113,7 @@ export function TableScreen({ onBack }: { onBack: () => void }) {
         </div>
       </div>
 
+      {overlay}
       <div className="my-area">
         <div className="action-bar">
           {(['chi', 'pon', 'ron', 'skip'] as const).map((a) => (

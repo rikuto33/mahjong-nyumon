@@ -898,6 +898,7 @@ button {
 
 .action-bar {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
   min-height: var(--tap);
@@ -1465,10 +1466,95 @@ button {
   width: min(380px, calc(100vw - 32px));
 }
 
+/* 横画面：説明は右上に浮かせるが、下のボタンと手牌には届かせない（長いときは箱の中でスクロール） */
+.tour-box {
+  max-height: calc(100dvh - 116px - 1.5 * var(--my-tile));
+  overflow-y: auto;
+}
+
+.tour-box .button-row {
+  position: sticky;
+  bottom: -14px;
+  margin-bottom: -14px;
+  padding: 4px 0 14px;
+  background: var(--felt-dark);
+}
+
+.game-hint:empty {
+  display: none;
+}
+
+/* 縦画面：重ねずに、卓とボタンの間に置く */
 @media (orientation: portrait) {
   .tour-box {
+    position: relative;
     top: auto;
-    bottom: 200px;
+    right: auto;
+    flex: none;
+    align-self: center;
+    width: calc(100% - 24px);
+    max-width: 560px;
+    max-height: 45dvh;
+    margin: 4px 0 8px;
+  }
+  .table-top {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    max-width: none;
+    padding: 8px 12px 4px;
+  }
+}
+
+/* スマホの縦画面：説明を詰めて、卓をできるだけ広く残す */
+@media (orientation: portrait) and (max-width: 480px) {
+  .table-screen {
+    --dora-tile: 22px;
+  }
+  .table-top {
+    padding: 4px 12px 0;
+  }
+  .table-top .dora-box {
+    padding: 4px 8px;
+    gap: 2px;
+  }
+  .table-top .dora-label {
+    font-size: 0.7rem;
+    line-height: 1.2;
+  }
+  .tour-box {
+    max-height: 40dvh;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+  .tour-box p {
+    margin-bottom: 6px;
+  }
+  .tour-box .legend {
+    font-size: 0.75rem;
+  }
+  .tour-box .button-row {
+    bottom: -10px;
+    margin: 0 0 -10px;
+    padding: 2px 0 8px;
+  }
+  .my-area .my-hand-row {
+    padding-top: 12px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+  .tour-box {
+    top: max(8px, env(safe-area-inset-top));
+    /* 中央の卓（約 180px 角）にかからない幅 */
+    width: calc(50vw - 100px);
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .tour-box p {
+    margin-bottom: 6px;
   }
 }
 
