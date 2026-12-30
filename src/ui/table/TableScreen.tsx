@@ -37,12 +37,12 @@ function MeldView({ meld, width }: { meld: Meld; width: string }) {
 
 /** 1 人分（河・点数・他家の手牌）。卓の中心を軸に回転させて四方に置く */
 function Seat({ seat, position }: { seat: SeatView; position: 0 | 1 | 2 | 3 }) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   return (
     <div className={`seat seat-${position}`}>
       <div className={`seat-score ${seat.riichi ? 'riichi' : ''}`}>
         <span className={`seat-wind ${seat.wind === 1 ? 'dealer' : ''}`}>{t(`table.wind${seat.wind}` as MessageKey)}</span>
-        <span>{seat.score.toLocaleString('de-DE')}</span>
+        <span>{num(seat.score)}</span>
         {seat.riichi && <span className="riichi-stick" aria-label={t('actions.riichi')} />}
       </div>
       <River discards={seat.discards} />

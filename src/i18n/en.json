@@ -1,0 +1,1276 @@
+{
+  "app": {
+    "title": "Learn Mahjong",
+    "subtitle": "Japanese Riichi Mahjong, explained step by step"
+  },
+  "title": {
+    "start": "Start from the beginning",
+    "continue": "Continue",
+    "settings": "Settings",
+    "yakuDex": "Yaku guide",
+    "language": "Language"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "tileHints": "Hints on the tiles",
+    "tileHintsDesc": "Shows a small hint in the corner: the number on Manzu, E, S, W, N on the winds, and the name on the dragons (Haku, Hatsu, Chun). Pinzu and Souzu have no hint, so that you learn to count the circles and sticks yourself.",
+    "on": "On",
+    "off": "Off",
+    "progress": "Progress",
+    "resetProgress": "Reset progress",
+    "resetConfirm": "Really reset all stages? This cannot be undone.",
+    "resetYes": "Yes, reset",
+    "resetDone": "Your progress has been reset.",
+    "storageUnavailable": "Settings and progress cannot be saved on this device. They only last until the page is closed.",
+    "gameHints": "Hints during play",
+    "gameHintsDesc": "Shows short hints in exercises and matches, for example how many tiles you still need.",
+    "aiLevel": "Opponent strength",
+    "aiLevelDesc": "Applies to the match in stage 12.",
+    "easy": "Easy",
+    "normal": "Normal",
+    "sound": "Sound"
+  },
+  "language": {
+    "de": "Deutsch",
+    "ja": "日本語",
+    "uk": "Українська",
+    "en": "English"
+  },
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "prev": "Previous",
+    "done": "Done",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "comingSoon": "This part is still being made.",
+    "page": "{n} / {total}",
+    "inShort": "In short:",
+    "startPractice": "Start",
+    "score": "{score} of {total} correct.",
+    "failed": "You need at least {need} correct answers for this stage. Try again.",
+    "question": "Question {n} of {total}",
+    "correct": "Correct.",
+    "wrong": "Not correct.",
+    "notNeeded": "You don't need to memorize this."
+  },
+  "tile": {
+    "suit": {
+      "m": "Manzu",
+      "p": "Pinzu",
+      "s": "Souzu"
+    },
+    "number": "{n} {suit}",
+    "red": "Red 5 {suit}",
+    "z1": "East (Ton)",
+    "z2": "South (Nan)",
+    "z3": "West (Sha)",
+    "z4": "North (Pei)",
+    "z5": "White dragon (Haku)",
+    "z6": "Green dragon (Hatsu)",
+    "z7": "Red dragon (Chun)",
+    "faceDown": "face-down tile"
+  },
+  "tileHint": {
+    "z1": "E",
+    "z2": "S",
+    "z3": "W",
+    "z4": "N",
+    "z5": "Haku",
+    "z6": "Hatsu",
+    "z7": "Chun"
+  },
+  "stages": {
+    "title": "Stages",
+    "stageN": "Stage {n}",
+    "locked": "Locked",
+    "lockedHint": "Finish the previous stage first.",
+    "cleared": "Cleared",
+    "open": "Open",
+    "yakuDex": "Yaku guide",
+    "intro": "A first game",
+    "tiles": "Getting to know the tiles",
+    "shape": "The complete hand",
+    "solo": "Playing alone",
+    "tenpai": "Tenpai and waiting tiles",
+    "yaku": "Yaku: the condition for winning",
+    "ron": "Ron and Yaku",
+    "calls": "Calling tiles: Pon, Chi, Kan",
+    "dora": "Dora",
+    "flow": "How a match works",
+    "finale": "The real match",
+    "strategy": "Playing with a plan"
+  },
+  "stageMenu": {
+    "explain": "Explanation",
+    "explainDesc": "The rules of this stage in short steps.",
+    "guided": "Exercise",
+    "guidedDesc": "Practice step by step with guidance. You only tap what is shown.",
+    "practice": "Review questions",
+    "practiceDesc": "Check whether you understood everything. If you get enough right, the next stage opens.",
+    "clearedNote": "You have cleared this stage. You can repeat it at any time.",
+    "play": "Play along",
+    "playDesc": "Play one game at a real table. You only tap what is shown.",
+    "scenarios": "Scenarios",
+    "scenariosDesc": "Four games at the table. You decide what to discard, and the thinking behind it is explained."
+  },
+  "actions": {
+    "pon": "Pon",
+    "chi": "Chi",
+    "kan": "Kan",
+    "ron": "Ron",
+    "tsumo": "Tsumo",
+    "riichi": "Riichi",
+    "skip": "Pass"
+  },
+  "table": {
+    "preview": "Table (preview)",
+    "previewNote": "For viewing only. Tap one of your tiles to lift it, and tap it again to discard it.",
+    "doraIndicator": "Dora indicator",
+    "round": "{wind} {n}",
+    "honba": "{n} Honba",
+    "riichiSticks": "{n} Riichi",
+    "remaining": "{n} left",
+    "wind1": "East",
+    "wind2": "South",
+    "wind3": "West",
+    "wind4": "North"
+  },
+  "yaku": {
+    "riichi": {
+      "name": "Riichi",
+      "desc": "You declare Riichi when your hand is Tenpai and you have not taken any tiles from others. You pay a deposit of 1,000 points. After that you may no longer change your hand."
+    },
+    "ippatsu": {
+      "name": "Ippatsu",
+      "desc": "You win after declaring Riichi, before your next discard and before anyone calls a tile."
+    },
+    "menzenTsumo": {
+      "name": "Menzen Tsumo",
+      "desc": "You draw the winning tile yourself (Tsumo) without having taken any tiles from others."
+    },
+    "tanyao": {
+      "name": "Tanyao",
+      "desc": "The whole hand consists only of number tiles from 2 to 8: no 1s, no 9s, no honor tiles."
+    },
+    "pinfu": {
+      "name": "Pinfu",
+      "desc": "Four sequences, a pair with no Yaku value, and a wait on two sides (Ryanmen). Only without tiles from others."
+    },
+    "iipeikou": {
+      "name": "Iipeikou",
+      "desc": "Two identical sequences in the same suit, for example 2-3-4 Manzu twice. Only without tiles from others."
+    },
+    "haku": {
+      "name": "Yakuhai: Haku",
+      "desc": "A triplet of white dragons."
+    },
+    "hatsu": {
+      "name": "Yakuhai: Hatsu",
+      "desc": "A triplet of green dragons."
+    },
+    "chun": {
+      "name": "Yakuhai: Chun",
+      "desc": "A triplet of red dragons."
+    },
+    "seatWind": {
+      "name": "Yakuhai: seat wind",
+      "desc": "A triplet of your own wind (the wind of your seat)."
+    },
+    "roundWind": {
+      "name": "Yakuhai: round wind",
+      "desc": "A triplet of the wind of the current round. In the East round, this is East."
+    },
+    "haitei": {
+      "name": "Haitei",
+      "desc": "You win by Tsumo with the very last tile of the wall."
+    },
+    "houtei": {
+      "name": "Houtei",
+      "desc": "You win by Ron with the very last discard of the game."
+    },
+    "rinshan": {
+      "name": "Rinshan Kaihou",
+      "desc": "After a Kan you draw a replacement tile and win with exactly that tile."
+    },
+    "chankan": {
+      "name": "Chankan",
+      "desc": "Another player extends a Pon to a Kan, and that very tile is your winning tile."
+    },
+    "doubleRiichi": {
+      "name": "Double Riichi",
+      "desc": "You declare Riichi with your very first discard, before anyone calls a tile."
+    },
+    "chiitoitsu": {
+      "name": "Chiitoitsu",
+      "desc": "Seven different pairs. Four identical tiles do not count as two pairs. Only without tiles from others."
+    },
+    "chanta": {
+      "name": "Chanta",
+      "desc": "Every group and the pair contain a 1, a 9 or an honor tile. At least one of the groups is a sequence."
+    },
+    "ittsu": {
+      "name": "Ittsu",
+      "desc": "The sequences 1-2-3, 4-5-6 and 7-8-9 in the same suit."
+    },
+    "sanshokuDoujun": {
+      "name": "Sanshoku Doujun",
+      "desc": "The same sequence in all three suits, for example 2-3-4 in Manzu, Pinzu and Souzu."
+    },
+    "sanshokuDoukou": {
+      "name": "Sanshoku Doukou",
+      "desc": "The same triplet in all three suits, for example three 3s in Manzu, Pinzu and Souzu."
+    },
+    "sankantsu": {
+      "name": "Sankantsu",
+      "desc": "Three Kan (groups of four identical tiles)."
+    },
+    "toitoi": {
+      "name": "Toitoi",
+      "desc": "All four groups are triplets (or Kan)."
+    },
+    "sanankou": {
+      "name": "Sanankou",
+      "desc": "Three triplets that you drew entirely yourself (not completed by Pon or by Ron)."
+    },
+    "shousangen": {
+      "name": "Shousangen",
+      "desc": "Two triplets of dragons and a pair of the third dragon."
+    },
+    "honroutou": {
+      "name": "Honroutou",
+      "desc": "The hand consists only of 1s, 9s and honor tiles."
+    },
+    "ryanpeikou": {
+      "name": "Ryanpeikou",
+      "desc": "Iipeikou twice: two sets of two identical sequences. Only without tiles from others."
+    },
+    "junchan": {
+      "name": "Junchan",
+      "desc": "Every group and the pair contain a 1 or a 9. No honor tiles. At least one of the groups is a sequence."
+    },
+    "honitsu": {
+      "name": "Honitsu",
+      "desc": "Only one suit (Manzu, Pinzu or Souzu) plus honor tiles."
+    },
+    "chinitsu": {
+      "name": "Chinitsu",
+      "desc": "The whole hand consists of a single suit, without honor tiles."
+    },
+    "tenhou": {
+      "name": "Tenhou",
+      "desc": "The dealer wins with their first 14 tiles."
+    },
+    "chiihou": {
+      "name": "Chiihou",
+      "desc": "A non-dealer wins with their very first drawn tile, before anyone calls a tile."
+    },
+    "daisangen": {
+      "name": "Daisangen",
+      "desc": "Triplets of all three dragons."
+    },
+    "suuankou": {
+      "name": "Suuankou",
+      "desc": "Four triplets that you drew entirely yourself."
+    },
+    "suuankouTanki": {
+      "name": "Suuankou Tanki",
+      "desc": "Suuankou where you are waiting for the tile that makes the pair. Counts as a double Yakuman."
+    },
+    "tsuuiisou": {
+      "name": "Tsuuiisou",
+      "desc": "The hand consists only of honor tiles."
+    },
+    "ryuuiisou": {
+      "name": "Ryuuiisou",
+      "desc": "Only green tiles: 2, 3, 4, 6 and 8 Souzu and the green dragon. The green dragon is not required."
+    },
+    "chinroutou": {
+      "name": "Chinroutou",
+      "desc": "The hand consists only of 1s and 9s."
+    },
+    "kokushi": {
+      "name": "Kokushi Musou",
+      "desc": "One of every 1, every 9 and every honor tile, plus a second copy of one of them."
+    },
+    "kokushi13": {
+      "name": "Kokushi Musou, 13 waiting tiles",
+      "desc": "Kokushi Musou where you already have all 13 kinds once and are waiting for any of them. Counts as a double Yakuman."
+    },
+    "shousuushi": {
+      "name": "Shousuushi",
+      "desc": "Triplets of three winds and a pair of the fourth wind."
+    },
+    "daisuushi": {
+      "name": "Daisuushi",
+      "desc": "Triplets of all four winds. Counts as a double Yakuman."
+    },
+    "suukantsu": {
+      "name": "Suukantsu",
+      "desc": "Four Kan."
+    },
+    "chuuren": {
+      "name": "Chuuren Poutou",
+      "desc": "Only one suit, without tiles from others: 1-1-1, one each of 2 to 8, 9-9-9, plus any one tile of the same suit."
+    },
+    "junseiChuuren": {
+      "name": "Junsei Chuuren Poutou",
+      "desc": "Chuuren Poutou where you already had 1-1-1-2-3-4-5-6-7-8-9-9-9 and were waiting for all nine tiles. Counts as a double Yakuman."
+    }
+  },
+  "dex": {
+    "title": "Yaku guide",
+    "intro": "All Yaku that are valid in Mahjong Soul. The ones marked “Stage 6” are enough to begin with. You don't need to memorize the rest.",
+    "han": "{n} Han",
+    "openHan": "with called tiles: {n} Han",
+    "closedOnly": "only with a closed hand (no Pon or Chi)",
+    "yakuman": "Yakuman",
+    "doubleYakuman": "Double Yakuman",
+    "g1": "1 Han",
+    "g2": "2 Han",
+    "g3": "3 Han and more",
+    "gY": "Yakuman",
+    "lesson": "Stage 6",
+    "example": "Example",
+    "winTile": "Winning tile",
+    "tsumo": "Tsumo",
+    "ron": "Ron",
+    "riichi": "with Riichi"
+  },
+  "result": {
+    "tsumo": "Tsumo",
+    "ron": "Ron",
+    "han": "{n} Han",
+    "fu": "{n} Fu",
+    "dora": "Dora",
+    "aka": "Aka-Dora",
+    "ura": "Ura-Dora",
+    "mangan": "Mangan",
+    "haneman": "Haneman",
+    "baiman": "Baiman",
+    "sanbaiman": "Sanbaiman",
+    "kazoeYakuman": "Kazoe-Yakuman",
+    "yakuman": "Yakuman",
+    "multiYakuman": "{n}x Yakuman",
+    "points": "{n} points",
+    "payRon": "The player who discarded the tile pays {n} points.",
+    "payTsumoChild": "The dealer pays {d} points, the other two pay {c} points each.",
+    "payTsumoDealer": "All other players pay {e} points each.",
+    "note": "The more Han, the more points. The game calculates the points automatically."
+  },
+  "game": {
+    "names": {
+      "0": "You",
+      "1": "Right",
+      "2": "Opposite",
+      "3": "Left"
+    },
+    "kyuushu": "Abort (Kyuushu)",
+    "tip": "Tip",
+    "riichiMode": "Choose the tile you want to discard when declaring Riichi.",
+    "cancel": "Cancel",
+    "chooseChi": "Which sequence do you want to make?",
+    "chooseKan": "Which Kan?",
+    "hint": {
+      "shanten": "You need at least {n} more tiles to reach Tenpai.",
+      "tenpai": "Tenpai. Waiting tiles: {list}",
+      "furiten": "Furiten: you cannot win by Ron right now.",
+      "oneAway": "You need 1 more tile to reach Tenpai.",
+      "ron": "You can call Ron on this tile.",
+      "tsumo": "Your hand is complete. Tap “Tsumo”.",
+      "tipShown": "Good tiles to discard are marked."
+    },
+    "result": {
+      "winTsumo": "Tsumo. Winner: {name}",
+      "winRon": "Ron. Winner: {name}. Discarded by: {from}",
+      "pao": "Pao (responsibility for the Yakuman): {name}",
+      "exhaustive": "Ryuukyoku: the wall is empty.",
+      "kyuushu": "Aborted: Kyuushu Kyuuhai.",
+      "suufon": "Aborted: everyone discarded the same wind first.",
+      "suucha": "Aborted: all four players declared Riichi.",
+      "suukaikan": "Aborted: four Kan by different players.",
+      "nagashi": "Nagashi Mangan: {name}",
+      "tenpai": "Tenpai",
+      "noten": "Noten",
+      "scores": "Points",
+      "next": "Next",
+      "ura": "Ura-Dora indicator"
+    },
+    "final": {
+      "title": "Final result",
+      "place": "Place {n}",
+      "newGame": "New match",
+      "reason": {
+        "tobi": "A player dropped below 0 points.",
+        "target": "Someone reached 30,000 points.",
+        "agariYame": "In the last game, the dealer was in first place with at least 30,000 points and won.",
+        "tenpaiYame": "In the last game, the dealer was in first place with at least 30,000 points and was Tenpai.",
+        "maxRound": "South 4 is over."
+      }
+    },
+    "south": "Nobody has 30,000 points: the match continues into the South round."
+  },
+  "finale": {
+    "explain": {
+      "s1": {
+        "title": "The real match",
+        "body": "Now you play a whole Tonpuusen match against three computer opponents. All the rules you have learned apply."
+      },
+      "s2": {
+        "title": "The opponents",
+        "body": "You can choose easy or normal opponents. Easy opponents make mistakes more often, hardly ever call tiles and don't watch out for danger. Normal opponents reach Tenpai faster, declare Riichi and play safe when someone else declares Riichi."
+      },
+      "s3": {
+        "title": "Hints",
+        "body": "If “Hints during play” is turned on in the settings, you can see how many tiles you still need, whether you are Tenpai and which tiles you are waiting for. “Tip” marks good tiles to discard."
+      },
+      "s4": {
+        "title": "Controls",
+        "body": "Tap a tile to lift it, and tap it again to discard it. Buttons such as Pon, Chi, Kan, Ron, Tsumo or Riichi only appear when they are possible. With “Pass” you let an opportunity go."
+      }
+    },
+    "tour": {
+      "intro": "A short tour of the table.",
+      "t1": "In the middle you see the current game (for example East 2), the Honba, the Riichi deposits on the table and how many tiles are left in the wall.",
+      "t2": "Each side of the center shows that player's seat wind and points. The dealer is marked in gold. A white stick shows that the player has declared Riichi.",
+      "t3": "The Dora indicators are at the top left. After a Kan, another one is turned over.",
+      "t4": "In front of each player are their discarded tiles (Kawa), six per row. A tile lying sideways shows a Riichi declaration.",
+      "t5": "You only see the backs of your opponents' hands. Their called groups lie face up next to them.",
+      "t6": "Your hand is at the bottom. Tap a tile, then tap it again to discard it.",
+      "t7": "Your called groups are to the right of your hand.",
+      "t8": "The buttons for Pon, Chi, Kan, Ron, Tsumo and Riichi appear above your hand when they are possible.",
+      "finished": "The tour is over. Now you can play the match."
+    },
+    "start": "Start match",
+    "chooseLevel": "Choose how strong the opponents are.",
+    "passed": "Stage 12 cleared. You have completed all stages."
+  },
+  "tiles": {
+    "explain": {
+      "s1": {
+        "title": "The tiles",
+        "body": "Mahjong is played with tiles, just as other games are played with cards. In Japanese the tiles are called Hai.\nThere are 34 different tiles. There are 4 copies of each, so 136 tiles in total.\nThere are two types: number tiles and honor tiles.",
+        "summary": "136 tiles, 34 different ones, four of each."
+      },
+      "s2": {
+        "title": "Number tiles: Manzu",
+        "body": "There are three suits with the numbers 1 to 9. The first suit is called Manzu.\nThe number is written at the top as a Chinese character, and all of them have the character 萬 at the bottom.\nIf the tile hints are turned on, the number is also shown in the corner.",
+        "summary": "You recognize Manzu by the 萬 at the bottom."
+      },
+      "s3": {
+        "title": "Number tiles: Pinzu",
+        "body": "The second suit is called Pinzu. The number of circles is the number of the tile.\nPinzu and Souzu have no number in the corner to help you. Count the circles and sticks yourself.",
+        "summary": "Pinzu are circles. Count them."
+      },
+      "s4": {
+        "title": "Number tiles: Souzu",
+        "body": "The third suit is called Souzu. The number of bamboo sticks is the number of the tile.\nThe 1 looks different: it shows a single large bamboo. In many other Mahjong games, the 1 Souzu shows a bird.",
+        "summary": "Souzu are bamboo sticks. The 1 looks special."
+      },
+      "s5": {
+        "title": "Honor tiles: the winds",
+        "body": "Besides the number tiles there are honor tiles (Jihai). They have no number.\nFour of them are winds: 東 East (Ton), 南 South (Nan), 西 West (Sha) and 北 North (Pei).\nYou saw in stage 1 that every seat at the table has a wind. What this is good for comes later.",
+        "summary": "Four wind tiles: East, South, West, North."
+      },
+      "s6": {
+        "title": "Honor tiles: the dragons",
+        "body": "The other three honor tiles are dragons (Sangenpai): white (Haku), 發 green (Hatsu) and 中 red (Chun).\nThe white dragon is a blank tile with no character.",
+        "summary": "Three dragons: white (blank), green (發), red (中)."
+      },
+      "s7": {
+        "title": "Red fives",
+        "body": "In each of the three suits, one of the four 5s is red. A red 5 counts like a normal 5.\nBut it gives extra points. Bonus tiles like this are called Dora, and the red fives are called Aka-Dora (“red Dora”). More about this in stage 9.",
+        "summary": "Red fives give more points."
+      },
+      "s8": {
+        "title": "Summary",
+        "body": "3 suits with 9 numbers each: 27 number tiles.\n4 winds and 3 dragons: 7 honor tiles.\nThat makes 34 tiles, with four of each: 136 tiles."
+      }
+    },
+    "guided": {
+      "intro": "Here are all 34 tiles and the three red fives. Tap the tile you are asked for.",
+      "g1": {
+        "prompt": "Tap the 1 Manzu. The character 一 means 1.",
+        "after": "Correct. All Manzu have the character 萬 at the bottom."
+      },
+      "g2": {
+        "prompt": "Tap the 7 Pinzu. Count the circles.",
+        "after": "Correct: seven circles."
+      },
+      "g3": {
+        "prompt": "Tap the 1 Souzu. It looks different from the other Souzu.",
+        "after": "Correct. The 1 Souzu shows a single large bamboo."
+      },
+      "g4": {
+        "prompt": "Tap the East wind (東, Ton).",
+        "after": "Correct. The dealer of a game always sits on East. More about this in stage 10."
+      },
+      "g5": {
+        "prompt": "Tap the white dragon (Haku).",
+        "after": "Correct. The white dragon is the tile with no character."
+      },
+      "g6": {
+        "prompt": "Tap the red 5 Manzu.",
+        "after": "Correct. It counts as a 5 and also gives extra points."
+      },
+      "finished": "The exercise is over. Next come the review questions."
+    },
+    "quiz": {
+      "intro": "{total} questions. You need at least {need} correct answers for this stage.",
+      "start": "Start",
+      "findTile": "Tap: {name}",
+      "nameTile": "What is this tile called?",
+      "correct": "Correct.",
+      "wrong": "Not correct. The right answer is: {name}.",
+      "question": "Question {n} of {total}",
+      "score": "{score} of {total} correct.",
+      "passed": "Stage 2 cleared. Stage 3 is now open.",
+      "failed": "You need at least {need} correct answers for this stage. Try again."
+    }
+  },
+  "shape": {
+    "explain": {
+      "s1": {
+        "title": "The goal",
+        "body": "Each player has 13 tiles. On your turn you take one more tile, so you have 14. Then you discard one tile.\nThe goal is a complete hand of 14 tiles: 4 groups and 1 pair.\nWith a complete hand you can win. This is called Agari. (Stage 6 adds one more condition.)",
+        "summary": "Complete hand = 4 groups + 1 pair."
+      },
+      "s2": {
+        "title": "Group 1: Shuntsu (sequence)",
+        "body": "A Shuntsu is a sequence: three numbers in a row in the same suit, for example 3-4-5.\nThe numbers don't wrap around: 8-9-1 is not a sequence. You cannot make a sequence with honor tiles.",
+        "summary": "Sequence = three numbers in a row, same suit."
+      },
+      "s3": {
+        "title": "Group 2: Koutsu (triplet)",
+        "body": "A Koutsu is a triplet: three identical tiles. You can make one with number tiles or with honor tiles.",
+        "summary": "Triplet = three identical tiles."
+      },
+      "s4": {
+        "title": "The pair: Jantou",
+        "body": "You also need a pair: two identical tiles. It is called Jantou.",
+        "summary": "Pair = two identical tiles."
+      },
+      "s5": {
+        "title": "A complete hand",
+        "body": "This is what a complete hand looks like: 4 groups and 1 pair, so 3 + 3 + 3 + 3 + 2 = 14 tiles.\nA red 5 counts like a normal 5."
+      },
+      "s6": {
+        "title": "Exceptions",
+        "body": "There is a special complete hand made of seven pairs (Chiitoitsu). You will learn about it in stage 6. A second special hand is so rare that you don't need to memorize it now.\nThere are also groups of four identical tiles (Kan). They come in stage 8.",
+        "summary": "Almost always: 4 groups + 1 pair."
+      }
+    },
+    "guided": {
+      "intro": "These 14 tiles form a complete hand. Divide them into groups step by step.",
+      "g1": {
+        "prompt": "Tap 2, 3 and 4 Manzu and then “Make group”.",
+        "after": "This is a Shuntsu (sequence): 2-3-4 in the same suit."
+      },
+      "g2": {
+        "prompt": "Tap 6, 7 and 8 Pinzu and make a group.",
+        "after": "Another Shuntsu: 6-7-8 Pinzu."
+      },
+      "g3": {
+        "prompt": "Tap the three 3 Souzu and make a group.",
+        "after": "Three identical tiles: a Koutsu (triplet)."
+      },
+      "g4": {
+        "prompt": "Tap the three East tiles and make a group.",
+        "after": "You can make a Koutsu with honor tiles too."
+      },
+      "g5": {
+        "prompt": "Tap the two 9 Manzu and make a group.",
+        "after": "This is the pair (Jantou). The hand is complete: 4 groups and 1 pair."
+      },
+      "finished": "The exercise is over. Next come the review questions."
+    },
+    "puzzle": {
+      "intro": "Divide each hand into 4 groups and 1 pair. Solve {total} puzzles to clear the stage.",
+      "start": "Start",
+      "instruction": "Tap tiles, then tap “Make group”. Goal: 4 groups and 1 pair.",
+      "makeGroup": "Make group",
+      "resetGroups": "Undo all groups",
+      "tip": "Tip",
+      "ungroupHint": "Tap a group to undo it.",
+      "shuntsu": "Shuntsu (sequence)",
+      "koutsu": "Koutsu (triplet)",
+      "pair": "Jantou (pair)",
+      "err": {
+        "wrongSize": "A group has 3 tiles, a pair has 2.",
+        "pairNotSame": "A pair consists of two identical tiles.",
+        "mixedSuits": "A sequence must be in a single suit.",
+        "honorSequence": "Honor tiles (winds and dragons) cannot form a sequence, only triplets and pairs.",
+        "notConsecutive": "The numbers of a sequence must follow each other directly, for example 4-5-6.",
+        "secondPair": "A complete hand has only one pair."
+      },
+      "tipStuck": "The hand doesn't work out with the groups you have made. Undo one of them.",
+      "tipShown": "These tiles form a group together.",
+      "solved": "Done: 4 groups and 1 pair. This is a complete hand.",
+      "task": "Puzzle {n} of {total}",
+      "nextTask": "Next puzzle",
+      "passed": "Stage 3 cleared. Stage 4 is now open."
+    }
+  },
+  "solo": {
+    "explain": {
+      "s1": {
+        "title": "Playing alone",
+        "body": "As in stage 1, you draw tiles and discard tiles. This time you play alone, without opponents, so you can practice in peace.\nYou get 13 tiles. The remaining tiles lie face down, ready to be drawn. They are called the wall (Yama).",
+        "summary": "Practice alone: draw and discard until the hand is complete."
+      },
+      "s2": {
+        "title": "Drawing and discarding",
+        "body": "Each turn you draw a tile from the wall. Then you have 14 tiles and discard one of them, so that 13 remain.\nDiscarded tiles lie face up in rows in front of you. These rows are called Kawa (“river”).\nTo discard: tap a tile and it lifts a little. Tap it again to discard it.",
+        "summary": "One tap lifts the tile, a second tap discards it."
+      },
+      "s3": {
+        "title": "Which tile to discard?",
+        "body": "Keep tiles that already form a group or almost form one, for example 4-5 (missing the 3 or the 6) or a pair.\nDiscard single tiles that don't fit with anything. Single honor tiles are often the first candidates, because they cannot form a sequence.",
+        "summary": "Keep what fits together. Discard single tiles."
+      },
+      "s4": {
+        "title": "Winning with Tsumo",
+        "body": "If the tile you draw completes your hand, the “Tsumo” button appears. Tsumo means: I drew the tile myself and I win.\nIn this stage a complete hand is enough to win. The extra condition comes in stage 6.",
+        "summary": "Hand complete with a tile you drew yourself: press “Tsumo”."
+      }
+    },
+    "guided": {
+      "intro": "Follow the instructions. You can only discard the tile that is named. The tile you drew is on the far right.",
+      "g1": {
+        "prompt": "You drew the 8 Pinzu. This makes 6-7-8 Pinzu a finished sequence. Now discard the East: tap it, then tap it again.",
+        "after": "The East didn't fit with any other tile. A single honor tile only becomes useful if you draw more of the same tile."
+      },
+      "g2": {
+        "prompt": "You drew the 8 Manzu. 8-9 Manzu is almost a sequence: only the 7 is missing. Discard the white dragon (Haku).",
+        "after": "Now you need just one more tile: the 7 Manzu. You will learn more about this situation in stage 5."
+      },
+      "g3": {
+        "prompt": "You drew the 2 Pinzu. It doesn't help you. Discard it right away.",
+        "after": "Discarding a tile right after drawing it is perfectly normal if it doesn't fit."
+      },
+      "g4": {
+        "prompt": "You drew the 7 Manzu. The hand is complete: 2-3-4 and 7-8-9 Manzu, 6-7-8 Pinzu, 3-4-5 Souzu and the pair of Chun. Tap “Tsumo”."
+      },
+      "finished": "You won with Tsumo. The exercise is over. Next come the review questions."
+    },
+    "game": {
+      "intro": "Play alone until your hand is complete. If you win with Tsumo, the stage is cleared.",
+      "start": "Start game",
+      "draws": "Turn {n}",
+      "wall": "Wall: {n}",
+      "hintMany": "You need at least {n} more tiles to complete your hand.",
+      "hintOne": "You need just one more tile.",
+      "hintAgari": "Your hand is complete. Tap “Tsumo”.",
+      "tip": "Tip",
+      "tipShown": "The best tiles to discard are marked.",
+      "won": "You won with Tsumo on turn {n}.",
+      "wonChiitoitsu": "This is Chiitoitsu (seven pairs), one of the special complete hands.",
+      "wonKokushi": "This is Kokushi Musou, one of the special complete hands.",
+      "passed": "Stage 4 cleared. Stage 5 is now open.",
+      "wallEmpty": "The wall is empty and the hand was not completed. Try again.",
+      "newGame": "New game"
+    }
+  },
+  "tenpai": {
+    "explain": {
+      "s1": {
+        "title": "Tenpai",
+        "body": "When you need just one more tile to complete your hand, you are Tenpai (“ready”).\nThis hand is Tenpai: only the 3 Souzu or the 6 Souzu is missing.",
+        "summary": "Tenpai = just one tile missing."
+      },
+      "s2": {
+        "title": "Waiting tiles",
+        "body": "The tiles that would complete your hand are called waiting tiles. In Japanese, the wait is called Machi.\nThe more different waiting tiles there are, the easier it is to win.",
+        "summary": "Waiting tiles = the tiles you win with."
+      },
+      "s3": {
+        "title": "Ryanmen: two sides",
+        "body": "Two neighboring numbers such as 4-5 wait on both sides: for the 3 or the 6. This shape is called Ryanmen and is the best one.",
+        "summary": "You don't need to memorize the names. The only important thing is: which tiles am I missing?"
+      },
+      "s4": {
+        "title": "Kanchan and Penchan",
+        "body": "With a gap such as 4-6, you wait only for the middle, the 5. This is called Kanchan.\n1-2 waits only for the 3, and 8-9 only for the 7. This is called Penchan.",
+        "summary": "You don't need to memorize the names. The only important thing is: which tiles am I missing?"
+      },
+      "s5": {
+        "title": "Shanpon and Tanki",
+        "body": "With two pairs, you wait for one of them to become a triplet. The other one stays the pair. This is called Shanpon.\nA single tile waits for an identical tile to make a pair. This is called Tanki.",
+        "summary": "You don't need to memorize the names. The only important thing is: which tiles am I missing?"
+      },
+      "s6": {
+        "title": "Several possibilities",
+        "body": "Some hands can be divided in different ways. For example, 2-3-4-5 Manzu waits for the 2 and the 5: 2-3-4 and a single 5, or 3-4-5 and a single 2.\nSo check every possibility.",
+        "summary": "Try out every way of dividing the hand."
+      }
+    },
+    "guided": {
+      "intro": "Each of these hands is Tenpai. Tap all the waiting tiles below.",
+      "g1": {
+        "prompt": "With 4-5 Souzu, the hand waits on both sides. Tap the 3 Souzu and the 6 Souzu.",
+        "after": "Correct: Ryanmen, two different waiting tiles."
+      },
+      "g2": {
+        "prompt": "Here the middle of 4-6 Manzu is missing. Tap the 5 Manzu.",
+        "after": "Correct: Kanchan, only one waiting tile."
+      },
+      "g3": {
+        "prompt": "1-2 Pinzu can only become a sequence with the 3. Tap the 3 Pinzu.",
+        "after": "Correct: Penchan. There is no number on the other side."
+      },
+      "g4": {
+        "prompt": "Two pairs: 5 Pinzu and 7 Souzu. One of them has to become a triplet. Tap the 5 Pinzu and the 7 Souzu.",
+        "after": "Correct: Shanpon. The tile that comes makes a triplet. The other pair stays the pair."
+      },
+      "g5": {
+        "prompt": "Four groups are finished, only the West is alone. Tap the West.",
+        "after": "Correct: Tanki. A second West makes the pair."
+      },
+      "finished": "The exercise is over. Next come the review questions."
+    },
+    "quiz": {
+      "intro": "{total} hands. For each hand, tap all the waiting tiles and then “Check”. You need at least {need} correct answers for this stage.",
+      "start": "Start",
+      "question": "Hand {n} of {total}",
+      "prompt": "This hand is Tenpai. Which tiles are missing? Tap all the waiting tiles.",
+      "check": "Check",
+      "correct": "Correct.",
+      "wrong": "Not quite. The right answer is: {tiles}.",
+      "score": "{score} of {total} correct.",
+      "passed": "Stage 5 cleared. Stage 6 is now open.",
+      "failed": "You need at least {need} correct answers for this stage. Try again."
+    }
+  },
+  "ron": {
+    "explain": {
+      "s1": {
+        "title": "Ron",
+        "body": "In stage 1 you won with Ron: with the tile another player had just discarded.\nMahjong Soul only shows you the “Ron” button when you are allowed to win with it.",
+        "summary": "Ron = winning with a tile another player discarded."
+      },
+      "s2": {
+        "title": "Ron needs a Yaku too",
+        "body": "Your hand needs a Yaku for Ron as well. Careful: Menzen Tsumo doesn't count here, because you didn't draw the tile yourself.\nSo a closed hand with no other Yaku can only win with Tsumo, unless you declare Riichi first.",
+        "summary": "For Ron you need a Yaku other than Menzen Tsumo. Riichi always helps."
+      },
+      "s3": {
+        "title": "Who pays?",
+        "body": "With Ron, only the player who discarded the tile pays. This is called dealing in. With Tsumo, all three other players pay together.",
+        "summary": "Whoever discards the winning tile pays everything alone."
+      },
+      "s4": {
+        "title": "Furiten",
+        "body": "If you have discarded one of your own waiting tiles, you may not win with Ron, not even with your other waiting tiles. Mahjong Soul then shows no Ron button. You can still win with Tsumo.\nThere are a few more special cases. You don't need to memorize them: Mahjong Soul keeps track for you.",
+        "summary": "If your tile comes but no Ron button appears, you are Furiten. Then only Tsumo works."
+      }
+    },
+    "guided": {
+      "intro": "Another player discards a tile. Check whether you can call Ron.",
+      "g1": {
+        "prompt": "Your hand is waiting for the 5 Pinzu or the 7 Souzu and consists only of tiles from 2 to 8 (Tanyao). Another player discards the 7 Souzu. Tap “Ron”.",
+        "after": "You won with Ron. The player who discarded the 7 Souzu pays everything."
+      },
+      "g2": {
+        "prompt": "The same hand, but the 5 Pinzu, one of your waiting tiles, is in your Kawa. Another player discards the 7 Souzu. There is no Ron button. Tap “Pass”.",
+        "after": "You are Furiten: one of your own waiting tiles is in your Kawa. That is why there is no Ron button. Tsumo would still work."
+      },
+      "g3": {
+        "prompt": "This hand is closed and Tenpai, but it has no Yaku. Another player discards the 9 Souzu. There is no Ron button. Tap “Pass”.",
+        "after": "No Yaku, no Ron. With Riichi the hand would have a Yaku, and with Tsumo too (Menzen Tsumo)."
+      },
+      "finished": "The exercise is over. Next come the review questions."
+    },
+    "quiz": {
+      "intro": "{total} hands. Another player discards your winning tile. Decide each time: if you call Ron now, does the hand have a Yaku? You need at least {need} correct answers for this stage.",
+      "prompt": "If you call Ron here, does the hand have a Yaku?",
+      "passed": "Stage 7 cleared. Stage 8 is now open."
+    }
+  },
+  "calls": {
+    "explain": {
+      "s1": {
+        "title": "Calling tiles",
+        "body": "You can take a tile another player has just discarded to finish a group. This is called calling (Naki). You already did it in stage 1.\nAfterwards you discard a tile, and play continues with the player to your right.",
+        "summary": "Calling = taking a discarded tile to finish a group."
+      },
+      "s2": {
+        "title": "Pon",
+        "body": "If you have two identical tiles, you can take the third one from any player. That makes a triplet. This is called Pon.",
+        "summary": "Pon: three identical tiles, from any player."
+      },
+      "s3": {
+        "title": "Chi",
+        "body": "For a sequence, you can only take a tile from the player to your left, the one whose turn is right before yours. This is called Chi.",
+        "summary": "Chi: a sequence, only from the player on the left."
+      },
+      "s4": {
+        "title": "Kan",
+        "body": "With four identical tiles you can call Kan. You then draw an extra tile, and there are additional Dora (stage 9).\nKan is rare. Mahjong Soul shows you the button when it is possible.",
+        "summary": "Four identical tiles = Kan. Brings more Dora."
+      },
+      "s6": {
+        "title": "Open hand",
+        "body": "After Pon or Chi your hand is open. Some Yaku are then no longer possible, for example Riichi, Menzen Tsumo and Chiitoitsu.",
+        "summary": "After Pon or Chi, Riichi, Menzen Tsumo and Chiitoitsu are no longer possible."
+      },
+      "s7": {
+        "title": "Fewer Han",
+        "body": "Some of the rarer Yaku are worth a little less with an open hand. You don't need to memorize this.\nTanyao and Yakuhai keep their full value with an open hand.",
+        "summary": "Tanyao and Yakuhai still work after Pon and Chi."
+      },
+      "s8": {
+        "title": "Careful: the Yaku",
+        "body": "When you call, you often lose the only Yaku you could have had. Only call if the hand will still have a Yaku afterwards, for example a triplet of dragons (Yakuhai) or Tanyao.",
+        "summary": "Only call if the hand will still have a Yaku afterwards."
+      },
+      "s9": {
+        "title": "A small restriction",
+        "body": "Right after Pon or Chi, there are some tiles you may not discard. Mahjong Soul blocks them automatically. You don't need to memorize this.",
+        "summary": "Mahjong Soul takes care of this for you."
+      }
+    },
+    "guided": {
+      "intro": "Another player discards a tile. Decide whether to take it.",
+      "g1": {
+        "prompt": "The player opposite discards the red dragon (Chun). You have two of them. Tap “Pon”, then discard the 1 Manzu.",
+        "after": "You have a triplet of Chun: Yakuhai. So your open hand has a Yaku. It is waiting for the 2 or 5 Souzu."
+      },
+      "g2": {
+        "prompt": "The player on the left discards the 5 Pinzu. With 6-7 Pinzu you can make a sequence. Tap “Chi”, then discard the 1 Manzu. The tiles marked in red are blocked right now; Mahjong Soul does this automatically.",
+        "after": "The hand consists only of tiles from 2 to 8: Tanyao also counts with an open hand. It is waiting for the 6 Souzu or the 8 Pinzu."
+      },
+      "g3": {
+        "prompt": "The same hand, but this time the player opposite discards the 5 Pinzu. There is no Chi button. Tap “Pass”.",
+        "after": "Chi only works with a tile from the player to your left. Pon, on the other hand, works with a tile from any player."
+      },
+      "g4": {
+        "prompt": "The player on the left discards the 5 Pinzu. You could call Chi, but then the hand would have no Yaku: Riichi would no longer be possible, and neither would Tanyao (because of the 1 Manzu and the Chun). Tap “Pass”.",
+        "after": "Good. As long as the hand stays closed, you can still declare Riichi later."
+      },
+      "finished": "The exercise is over. Next come the review questions."
+    },
+    "quiz": {
+      "intro": "{total} hands where you have called Pon or Chi. Another player discards your winning tile. Does the hand have a Yaku? You need at least {need} correct answers for this stage.",
+      "prompt": "You have called tiles. If you call Ron here, does the hand have a Yaku?",
+      "passed": "Stage 8 cleared. Stage 9 is now open."
+    }
+  },
+  "dora": {
+    "explain": {
+      "s1": {
+        "title": "Dora",
+        "body": "At the start of every game, one tile of the wall is turned over: the Dora indicator. The tile that comes next in order is the Dora.\nEach Dora in your hand is worth 1 Han. Here the indicator is the 3 Manzu, so the Dora is the 4 Manzu.",
+        "summary": "Dora = bonus tiles. In Mahjong Soul they sparkle, so you don't have to look for them."
+      },
+      "s2": {
+        "title": "The order",
+        "body": "Number tiles: the next higher tile. After the 9 comes the 1 again.\nWinds: East, South, West, North, then East again.\nDragons: Haku, Hatsu, Chun, then Haku again.",
+        "summary": "Always the next tile in the order."
+      },
+      "s3": {
+        "title": "Dora are not a Yaku",
+        "body": "Dora only make a hand more valuable. A hand without a Yaku cannot win, even with many Dora.",
+        "summary": "Dora make the hand worth more, but they don't replace a Yaku."
+      },
+      "s4": {
+        "title": "Aka-Dora",
+        "body": "Each of the three red fives is worth 1 extra Han. If the five is also the Dora, it counts for both.",
+        "summary": "Red fives are always Dora."
+      },
+      "s5": {
+        "title": "Ura-Dora",
+        "body": "If you win with Riichi, you also turn over the tile under the Dora indicator. It shows additional Dora: the Ura-Dora.\nWithout Riichi there are no Ura-Dora.",
+        "summary": "Riichi pays off twice: it also gives you a chance of Ura-Dora."
+      },
+      "s6": {
+        "title": "Kan-Dora",
+        "body": "After every Kan, another Dora indicator is turned over. So there are more Dora.",
+        "summary": "Kan = more Dora."
+      }
+    },
+    "guided": {
+      "intro": "A Dora indicator is shown at the top. Tap the tile below that is the Dora.",
+      "g1": {
+        "prompt": "The Dora indicator is the 3 Manzu. Which tile is the Dora?",
+        "after": "Correct: the 4 Manzu, the next higher tile."
+      },
+      "g2": {
+        "prompt": "The Dora indicator is the 9 Pinzu. Which tile is the Dora?",
+        "after": "Correct: after the 9 comes the 1 again. The Dora is the 1 Pinzu."
+      },
+      "g3": {
+        "prompt": "The Dora indicator is North. Which tile is the Dora?",
+        "after": "Correct: after North comes East again."
+      },
+      "g4": {
+        "prompt": "The Dora indicator is Chun. Which tile is the Dora?",
+        "after": "Correct: after Chun comes Haku again."
+      },
+      "g5": {
+        "prompt": "The Dora indicator is Haku. Which tile is the Dora?",
+        "after": "Correct: after Haku comes Hatsu."
+      },
+      "finished": "The exercise is over. Next come the review questions.",
+      "indicator": "Dora indicator",
+      "ura": "Ura-Dora indicator"
+    },
+    "quiz": {
+      "intro": "{total} questions. Find the Dora and count the Dora in a hand. You need at least {need} correct answers for this stage.",
+      "start": "Start",
+      "question": "Question {n} of {total}",
+      "pickPrompt": "Which tile is the Dora?",
+      "countPrompt": "How many Dora does this hand have in total? Count Dora, red fives and Ura-Dora together.",
+      "riichi": "Won with Riichi: the Ura-Dora count too.",
+      "correct": "Correct.",
+      "wrong": "Not correct.",
+      "answerPick": "The Dora is: {name}.",
+      "answerCount": "Dora: {dora}, red fives: {aka}, Ura-Dora: {ura}. Total: {total}.",
+      "score": "{score} of {total} correct.",
+      "passed": "Stage 9 cleared. Stage 10 is now open.",
+      "failed": "You need at least {need} correct answers for this stage. Try again."
+    }
+  },
+  "flow": {
+    "explain": {
+      "s1": {
+        "title": "Dealer and seat wind",
+        "body": "In every game one player is the dealer (Oya), and the others are non-dealers (Ko).\nThe dealer has the seat wind East. The player to their right has South, followed by West and North."
+      },
+      "s2": {
+        "title": "More points for the dealer",
+        "body": "If the dealer wins, they get 1.5 times as many points as a non-dealer.\nIf a non-dealer wins with Tsumo, the dealer pays twice as much as each of the other two.",
+        "summary": "The dealer wins more but also pays more: high risk, high return."
+      },
+      "s3": {
+        "title": "Game and round",
+        "body": "A game ends when someone wins or the wall is empty. After that, the next player (to the right) usually becomes the dealer.\nFour games make up a round: East 1 to East 4.",
+        "summary": "After each game, the next player usually becomes the dealer."
+      },
+      "s4": {
+        "title": "Renchan and Honba",
+        "body": "If the dealer wins, they stay the dealer and the same game number is played again. This is called Renchan.\nOne Honba is added each time. Each Honba gives the next winner 300 more points. If a non-dealer wins, the Honba are cleared.",
+        "summary": "If the dealer wins, they get to be the dealer again."
+      },
+      "s5": {
+        "title": "Ryuukyoku",
+        "body": "If the wall is empty and nobody has won, the game ends without a winner (Ryuukyoku).\nPlayers who are not Tenpai (Noten) pay the Tenpai players 3,000 points in total.\nIf the dealer is Tenpai, they stay the dealer. A Honba is always added after a Ryuukyoku.",
+        "summary": "Nobody wins: players who were Tenpai get points from the others."
+      },
+      "s6": {
+        "title": "Riichi deposits",
+        "body": "The 1,000 points paid for Riichi stay on the table, even after a Ryuukyoku. The next player to win gets all of them.",
+        "summary": "The next winner gets the Riichi deposits."
+      },
+      "s7": {
+        "title": "Aborted games",
+        "body": "In rare cases a game is aborted and played again with the same dealer.\nThere is one case you can declare yourself: if you have nine different 1s, 9s and honor tiles on your first turn, you can abort the game (Kyuushu Kyuuhai). Other cases happen automatically, for example when all four players declare Riichi.",
+        "summary": "Aborted games are rare. Mahjong Soul shows the button if you are allowed to declare one."
+      },
+      "s8": {
+        "title": "Tonpuusen",
+        "body": "Here you play Tonpuusen: a short match consisting of the East round (East 1 to East 4). Everyone starts with 25,000 points."
+      },
+      "s9": {
+        "title": "When does the match end?",
+        "body": "The match ends after East 4 if someone has at least 30,000 points. Otherwise it continues into the South round. There it ends as soon as someone reaches 30,000 points, or after South 4 at the latest.\nIf the dealer is in the lead in East 4 with at least 30,000 points, the match also ends in the case of a Renchan.\nIf someone drops below 0 points, the match ends immediately.",
+        "summary": "A match usually lasts four games. Mahjong Soul tells you when it is over."
+      },
+      "s10": {
+        "title": "The result",
+        "body": "At the end, your place is decided by points. In a tie, the player sitting closer to the first dealer is ahead.\nAny Riichi deposits still on the table at the end go to the player in first place.",
+        "summary": "In the end, your place is what counts."
+      },
+      "s0": {
+        "title": "Just for reading",
+        "body": "In this stage you learn how a whole match works. You don't need to memorize it: Mahjong Soul shows you everything and does the calculations for you. Just read through it once.",
+        "summary": "This stage is cleared as soon as you have read it."
+      }
+    },
+    "guided": {
+      "intro": "Follow how a match continues. You sit at the bottom and are the dealer in the first game.",
+      "g1": "East 1: you are the dealer (East). Everyone has 25,000 points.",
+      "g2": "You win as the dealer. Renchan: you stay the dealer, and there is 1 Honba. The next game is still called East 1.",
+      "g3": "The player on the right wins. The Honba are cleared, and that player becomes the dealer: East 2.",
+      "g4": "Ryuukyoku. The dealer (right) is Tenpai and stays the dealer. There is 1 Honba. The players who were Noten have paid.",
+      "g5": "Another Ryuukyoku, but this time the dealer is Noten. The next player becomes the dealer: East 3. The Honba still go up to 2.",
+      "finished": "The exercise is over.",
+      "dealer": "Dealer",
+      "you": "You"
+    }
+  },
+  "yakuLesson": {
+    "explain": {
+      "s1": {
+        "title": "No Yaku, no win",
+        "body": "A complete hand alone is not enough: it needs at least one Yaku. A Yaku is a certain feature of the hand, for example “only tiles from 2 to 8”.\nIn stage 1, your Yaku was the triplet of Chun.",
+        "summary": "Without a Yaku you may not win, even if the hand is complete."
+      },
+      "s2": {
+        "title": "Han and points",
+        "body": "Every Yaku is worth a certain number of Han. If the hand has several Yaku, their Han are added together.\nMahjong Soul calculates the points automatically.",
+        "summary": "More Han means more points. You don't have to count them."
+      },
+      "s3": {
+        "title": "Closed or open",
+        "body": "Do you remember Pon and Chi from stage 1? With them you take a tile another player discarded.\nIf you have not called Pon or Chi, your hand is closed. Some Yaku are only possible with a closed hand.",
+        "summary": "Closed = no Pon, no Chi. Some Yaku only work that way."
+      },
+      "s4": {
+        "title": "Riichi",
+        "body": "When you need just one more tile (Tenpai) and your hand is closed, you can declare Riichi: tap “Riichi” and discard a tile.\nYou pay a deposit of 1,000 points and may no longer change your hand. In return, you are sure to have a Yaku.",
+        "summary": "Riichi is the easiest Yaku: stay closed, reach Tenpai, press Riichi."
+      },
+      "s5": {
+        "title": "Menzen Tsumo",
+        "body": "If your hand is closed and you draw the last tile yourself (Tsumo), that is a Yaku. That is why you always had a Yaku in stage 4.",
+        "summary": "Closed + drawn yourself = a Yaku. It doesn't count for Ron."
+      },
+      "s6": {
+        "title": "Tanyao",
+        "body": "The whole hand consists only of number tiles from 2 to 8: no 1s, no 9s, no honor tiles.\nThis also works with Pon and Chi.",
+        "summary": "Only 2 to 8. It also works with Pon and Chi, which makes it very popular."
+      },
+      "s7": {
+        "title": "Yakuhai",
+        "body": "A triplet of dragons (Haku, Hatsu, Chun) is always a Yaku.\nSo is a triplet of the wind of your seat or of the round wind. In the East round, the round wind is East.\nThis also works with Pon.",
+        "summary": "Three identical dragons are always a Yaku. Pon is the easiest way to get them."
+      },
+      "s8": {
+        "title": "Toitoi",
+        "body": "All four groups are triplets, so three identical tiles each. No sequences.\nThis also works with Pon.",
+        "summary": "Collect only triplets. Pon gets you there quickly."
+      },
+      "s9": {
+        "title": "Chiitoitsu",
+        "body": "Seven different pairs instead of 4 groups and 1 pair. Only with a closed hand. The same pair twice does not count.",
+        "summary": "Collect seven pairs: the exception to the normal shape."
+      },
+      "s10": {
+        "title": "Bonus: Pinfu",
+        "body": "You don't need to memorize Pinfu yet, as it is a little harder.\nPinfu means: a closed hand, only sequences (no triplets), a pair that is not a dragon and not one of your winds, and a wait on two sides.\nIn the picture, the hand is waiting with 4-5 Souzu for the 3 or the 6.",
+        "summary": "A “calm” hand made only of sequences. Learn it later, when you feel confident."
+      },
+      "s11": {
+        "title": "That's enough for now",
+        "body": "There are many more Yaku. To begin with, these six are enough: Riichi, Menzen Tsumo, Tanyao, Yakuhai, Toitoi and Chiitoitsu.\nThe others are in the Yaku guide if you are curious.",
+        "summary": "With these six Yaku you can get started in Mahjong Soul."
+      }
+    },
+    "guided": {
+      "intro": "In this exercise you declare Riichi and then win with Tsumo.",
+      "g1": {
+        "prompt": "You drew the 5 Souzu. If you discard the East now, your 3 and 5 Souzu are waiting for the 4: you are Tenpai. Tap “Riichi”, then discard the East.",
+        "after": "You declared Riichi. The discarded tile lies sideways in your Kawa so that everyone can see the declaration. From now on you can no longer change your hand."
+      },
+      "g2": {
+        "prompt": "You drew the 9 Manzu. It doesn't complete your hand. After Riichi you have to discard it.",
+        "after": "After Riichi you discard every drawn tile that doesn't fit."
+      },
+      "g3": {
+        "prompt": "You drew the 4 Souzu. Your hand is complete. Tap “Tsumo”."
+      },
+      "finished": "You won. Your hand has two Yaku: Riichi and Menzen Tsumo."
+    },
+    "quiz": {
+      "intro": "{total} hands. For each hand, choose all the Yaku it has, or “No Yaku”. Next to the hand you can see what state it is in. You need at least {need} correct answers for this stage.",
+      "prompt": "Which Yaku does this hand have?",
+      "check": "Check",
+      "wrong": "Not quite. The right answer is: {list}.",
+      "passed": "Stage 6 cleared. Stage 7 is now open."
+    },
+    "choice": {
+      "riichi": "Riichi",
+      "menzenTsumo": "Menzen Tsumo",
+      "tanyao": "Tanyao",
+      "yakuhai": "Yakuhai (dragon/wind)",
+      "toitoi": "Toitoi",
+      "chiitoitsu": "Chiitoitsu",
+      "none": "No Yaku"
+    }
+  },
+  "intro": {
+    "welcome": "Welcome to the Mahjong table! Four players sit around the table, and you sit at the bottom.\nEach seat has a wind: East, South, West or North. You can see it in the middle, next to the points.\nThe player on East is the dealer. Here, that is the player to your left. You are on South.",
+    "goal": "Everyone has 13 tiles. On your turn, you draw one tile and discard one.\nThe goal is a complete hand. You will learn later exactly what that means. For now, just see how a game goes.",
+    "leftFirst": "The dealer starts: they draw a tile and discard one. Discarded tiles lie face up in front of each player.",
+    "yourTurn": "Now it's your turn. You drew a tile automatically (on the far right). The West doesn't fit with any of your tiles and is hardly any use to you otherwise. Discard it: tap it, then tap it again.",
+    "order": "Next is the player to your right, then the one opposite, then the one on the left. It keeps going around like this.",
+    "pon": "The player on the right discarded Chun (the red dragon). You have two of them.\nWith two identical tiles, you may take the third one from any player. This is called Pon. Tap “Pon”.",
+    "afterPon": "The three Chun now lie face up to the right of your hand. Because you took a tile, it is your turn right away: the players in between are skipped. You don't need the East any more. Discard it.",
+    "chi": "The player on the left discarded a red 5 Pinzu. It sparkles: red fives are Dora too. With your 4 and 6 Pinzu it makes the sequence 4-5-6.\nFor a sequence, you may only take a tile from the player to your left. This is called Chi. Tap “Chi”.",
+    "afterChi": "Discard the 9 Pinzu. Now you need just one more tile: the 5 or the 8 Souzu.",
+    "waiting": "Wait until someone discards the 5 or 8 Souzu, or until you draw it yourself.",
+    "ron": "The player opposite discarded the 8 Souzu. That completes your hand! Tap “Ron”.",
+    "end": "You won! Winning with a tile another player discarded is called Ron. That player pays you the points.\nIf you draw the last tile yourself, it is called Tsumo. That is a stroke of luck: then all the others pay.\nTo win, the hand also needs a condition, a Yaku. Here it was the triplet of Chun. The sparkling Dora increased your points. You will learn all of this step by step in the next stages.",
+    "next": "Next",
+    "cleared": "Stage 1 cleared. Stage 2 is now open.",
+    "turn2": "You drew a second 9 Manzu. Two identical tiles are a pair, and that is useful. Discard the North instead.",
+    "dora": "Do you see the sparkling 2 Manzu in your hand? Sparkling tiles are Dora: they give you more points when you win. So they are good to keep.",
+    "keepGoing": "It goes on like this, turn after turn: draw, discard. Over time, your tiles fit together better and better.",
+    "turn3": "With the 7 Souzu you now have 6 and 7 Souzu next to each other. You don't need the single 1 Manzu any more. Discard it.",
+    "turn4": "The South doesn't help you. Discard it right away. That is perfectly normal.",
+    "turn5": "The 1 Souzu is not the one you need. Discard it and keep waiting."
+  },
+  "quizHelp": {
+    "closed": "Closed: no Pon, no Chi",
+    "open": "Open: called Pon or Chi",
+    "tsumo": "Won with Tsumo (drawn yourself)",
+    "ron": "Won with Ron (another player's tile)",
+    "riichi": "Riichi was declared",
+    "simplesYes": "Only tiles from 2 to 8: yes",
+    "simplesNo": "Only tiles from 2 to 8: no",
+    "winds": "Your wind: South. Round wind: East.",
+    "winTile": "The tile outlined in green is the winning tile. The hand is already divided into groups.",
+    "answerYaku": "Yaku: {list}.",
+    "answerNoYaku": "No Yaku. The hand cannot win like this.",
+    "hasYaku": "Yes, it has a Yaku",
+    "noYaku": "No, no Yaku"
+  },
+  "scene": {
+    "from": {
+      "left": "The player on the left discards this tile.",
+      "opposite": "The player opposite discards this tile.",
+      "right": "The player on the right discards this tile."
+    },
+    "discarded": "Discarded tile",
+    "yourRiver": "Your Kawa (your discarded tiles)",
+    "yourHand": "Your hand",
+    "riichi": "You have declared Riichi."
+  },
+  "scenario": {
+    "good": "Correct!",
+    "ok": "Not bad. Slightly better here: {tile}.",
+    "wrong": "Not quite. Better here: {tile}.",
+    "legend": "Lines under your hand: green = finished group, yellow = almost finished (a pair or two tiles that fit together), gray = single.",
+    "legendPairs": "Lines under your hand: yellow = pair, gray = single.",
+    "or": " or "
+  },
+  "strategy": {
+    "explain": {
+      "s1": {
+        "title": "Look first, then plan",
+        "body": "At the start, look at your hand and think about which Yaku suits it best. You don't have to commit right away, but having a direction helps you decide what to discard.",
+        "summary": "Look at the hand first, then choose a goal."
+      },
+      "s2": {
+        "title": "Many tiles from 2 to 8: Tanyao",
+        "body": "If you have almost only tiles from 2 to 8, aim for Tanyao. Discard 1s, 9s and honor tiles first. Pon and Chi are allowed.",
+        "summary": "Keep 2 to 8, discard the rest first."
+      },
+      "s3": {
+        "title": "Many pairs: Toitoi and Yakuhai",
+        "body": "If you have many pairs, collect triplets (Toitoi). If you have a pair of dragons, call Pon as soon as the third one comes: then you are sure to have a Yaku.",
+        "summary": "A pair of dragons: call Pon, and the Yaku is certain."
+      },
+      "s4": {
+        "title": "Five or more pairs: Chiitoitsu",
+        "body": "If you have five or six pairs, aim for seven pairs. Don't call Pon: Chiitoitsu only works with a closed hand. At the end you wait for a single tile. Good choices are tiles that others are happy to discard, for example a wind that is not a Yaku for them.",
+        "summary": "Many pairs and no Pon: Chiitoitsu."
+      },
+      "s5": {
+        "title": "None of these: Riichi",
+        "body": "If none of these fits, stay closed and declare Riichi as soon as you are Tenpai. It is better to skip Pon and Chi then, otherwise you have no Yaku.",
+        "summary": "When in doubt: stay closed and declare Riichi."
+      }
+    },
+    "hub": {
+      "intro": "Four games, each with a different goal. You decide which tile to discard. Afterwards you see how to think about it.",
+      "start": "Let's go",
+      "tanyao": "Aiming for Tanyao",
+      "tanyaoDesc": "Discard 1s, 9s and honor tiles early, and use Chi to reach Tenpai faster.",
+      "riichi": "Stay closed and declare Riichi",
+      "riichiDesc": "Skip a Pon because it would leave you without a Yaku.",
+      "toitoi": "Yakuhai and Toitoi",
+      "toitoiDesc": "Many pairs: secure the dragons with Pon and collect triplets.",
+      "chiitoitsu": "Chiitoitsu",
+      "chiitoitsuDesc": "Collect seven pairs, without Pon."
+    },
+    "tanyao": {
+      "start": "Goal: Tanyao. Almost everything in your hand is a tile from 2 to 8. Only the 9 Manzu, the 9 Souzu and the East don't fit. You will discard these three over the next few turns.",
+      "h1": {
+        "prompt": "You drew the 8 Pinzu. Which tile do you discard?",
+        "why": "The 9 Manzu, the 9 Souzu and the East don't fit Tanyao and have no neighbors in your hand. All three are equally good to discard. The other tiles are already connected to neighbors, for example 3-4 and 6 Manzu. Keep those."
+      },
+      "wait": "The others take their turns.",
+      "h2": {
+        "prompt": "You drew the 5 Manzu: 3-4-5-6 Manzu are now connected. Which tile do you discard?",
+        "why": "Again, one of the tiles that don't fit Tanyao. Keep the tiles that are already connected."
+      },
+      "h3": {
+        "prompt": "The 4 Souzu connects your Souzu into 3-4-5-6. Which tile do you discard?",
+        "why": "The last tile that doesn't fit Tanyao. Now your hand consists only of tiles from 2 to 8, and you need just one more tile to reach Tenpai."
+      },
+      "chi": "The player on the left discards the 3 Pinzu, exactly the gap between your 2 and 4 Pinzu. You could also stay closed and declare Riichi later, which would make the hand worth more. But with Chi you are Tenpai right away, and you keep Tanyao. When you are starting out, reaching Tenpai quickly is a good approach. Tap “Chi”.",
+      "afterChi": {
+        "prompt": "Now you discard a tile. Which one makes you Tenpai?",
+        "why": "Both 3-4-5-6 Manzu and 3-4-5-6 Souzu have one tile too many. If you discard the 3 or the 6 in one suit, a finished sequence remains there, and with the other suit you wait for the 3 or the 6. All four options are equally good."
+      },
+      "tenpai": "You are Tenpai and have Tanyao. Now you wait.",
+      "ron": "There is your waiting tile! Tap “Ron”.",
+      "end": "You won with Tanyao. Remember: if you have many tiles from 2 to 8, discard the 1s, 9s and honor tiles early. Chi and Pon are allowed and get you to Tenpai faster."
+    },
+    "riichi": {
+      "start": "Goal: Riichi. Your hand has 1s and 9s, so Tanyao is unlikely, and you have no pair of dragons. So you stay closed and declare Riichi as soon as you are Tenpai.",
+      "h1": {
+        "prompt": "You drew the 9 Pinzu: 7-8-9 Pinzu is finished. Which tile do you discard?",
+        "why": "West and North are not Yaku tiles for you (you are on South) and have no neighbors. Both are equally good to discard. The single 1 Pinzu can still become a sequence with 2 and 3 Pinzu, and many different tiles can help the 6 Manzu. Keep those for now."
+      },
+      "wait": "The others take their turns.",
+      "h2": {
+        "prompt": "The 3 Souzu finishes 3-4-5 Souzu. Which tile do you discard?",
+        "why": "The second wind is again the least useful tile."
+      },
+      "passPon": "The player on the right discards the 9 Souzu. You could call Pon. But then your hand would be open: Riichi would no longer be possible, and you don't have Tanyao either. Without a Yaku you could not win. Tap “Pass”.",
+      "riichi": {
+        "prompt": "You drew the 8 Manzu. Which discard makes you Tenpai? Tap “Riichi” first, then the tile.",
+        "why": "If you discard the 1 Pinzu, your 6 and 8 Manzu wait for the 7 Manzu: Tenpai! Your hand is closed, so you declare Riichi. That is your Yaku."
+      },
+      "afterRiichi": "Riichi is declared. Now you wait.",
+      "tsumogiri": "The tile you drew is not your waiting tile. After Riichi you simply discard it again.",
+      "ron": "There is your waiting tile! Tap “Ron”.",
+      "end": "You won with Riichi. Remember: without another Yaku, stay closed, skip Pon and Chi, and declare Riichi as soon as you are Tenpai."
+    },
+    "toitoi": {
+      "start": "Goal: Yakuhai and Toitoi. You have many pairs: 2 Manzu, 7 Pinzu, 3 Souzu and Haku. Haku is a dragon: if it becomes a triplet, you are sure to have a Yaku.",
+      "h1": {
+        "prompt": "You drew the 8 Souzu: another pair! Which tile do you discard?",
+        "why": "Your single tiles (9 Manzu, 1 Pinzu, West, North) can only become pairs. Look at the discarded tiles: one West is already in the dealer's Kawa. So only two West are left, and it is the hardest one to pair up. That is why the West goes first."
+      },
+      "pon": "The player on the right discards Haku. With your pair it becomes a triplet, and your Yaku (Yakuhai) is certain. Tap “Pon”.",
+      "afterPon": {
+        "prompt": "Now discard a tile. Which one is least useful?",
+        "why": "With Haku, your Yaku is certain. The three single tiles (9 Manzu, 1 Pinzu, North) can only become pairs, and there are three left of each. So they are equally good to discard. Keep your pairs, because they can still become triplets."
+      },
+      "wait": "The others take their turns.",
+      "h2": {
+        "prompt": "You drew the 2 Manzu: a triplet! Which tile do you discard?",
+        "why": "Again, one of the single tiles. Everything else is now a triplet or a pair: Toitoi is getting closer."
+      },
+      "pon2": "The player on the right discards the 7 Pinzu. Pon! Then you already have three triplets. Tap “Pon”.",
+      "afterPon2": {
+        "prompt": "Discard a tile. After that you are Tenpai.",
+        "why": "The last single tile has to go. Now you wait for one of your pairs (3 Souzu or 8 Souzu) to become a triplet."
+      },
+      "tenpai": "Tenpai with Yakuhai and Toitoi. Wait for the 3 or 8 Souzu.",
+      "ron": "There is your waiting tile! Tap “Ron”.",
+      "end": "You won with Yakuhai (Haku) and Toitoi. Remember: with many pairs, collect triplets. Use Pon to turn a pair of dragons into a triplet. And tiles that have already been discarded are harder to pair up."
+    },
+    "chiitoitsu": {
+      "start": "Goal: Chiitoitsu. You already have four pairs. If one more comes, seven pairs (Chiitoitsu) is a good goal.",
+      "h1": {
+        "prompt": "You drew the 7 Manzu: the fifth pair! Which tile do you discard?",
+        "why": "In Chiitoitsu, every single tile is equally easy to turn into a pair. What matters is the end, when you wait for one single tile. The South is good for that: it is not a Yaku tile for the other three, so they are happy to discard it. Keep it and discard a number tile."
+      },
+      "passPon": "The player on the right discards the 9 Souzu. Pon would turn your pair into a triplet. But Chiitoitsu needs pairs and only works with a closed hand. Tap “Pass”.",
+      "wait": "The others take their turns.",
+      "riichi": {
+        "prompt": "You have a sixth pair! Which tile do you discard to wait for the last one? Tap “Riichi” first, then the tile.",
+        "why": "Discard the number tile and wait for the South. The others are more likely to discard it than a number tile from the middle."
+      },
+      "afterRiichi": "Riichi is declared. Now you wait.",
+      "tsumogiri": "The tile you drew is not your waiting tile. Discard it again.",
+      "ron": "There is your waiting tile! Tap “Ron”.",
+      "end": "You won with Chiitoitsu and Riichi. Remember: from five pairs on, Chiitoitsu is worth it. Don't call Pon, and at the end try to wait for a tile that others are happy to discard."
+    }
+  }
+}

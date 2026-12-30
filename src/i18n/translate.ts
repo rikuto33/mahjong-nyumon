@@ -1,9 +1,10 @@
 import de from './de.json';
 import ja from './ja.json';
 import uk from './uk.json';
+import en from './en.json';
 
-export type Lang = 'de' | 'ja' | 'uk';
-export const LANGS: readonly Lang[] = ['de', 'ja', 'uk'];
+export type Lang = 'de' | 'ja' | 'uk' | 'en';
+export const LANGS: readonly Lang[] = ['de', 'ja', 'uk', 'en'];
 export const DEFAULT_LANG: Lang = 'ja';
 
 type Dict = { [key: string]: string | Dict };
@@ -15,7 +16,7 @@ type Paths<T> = {
 
 export type MessageKey = Paths<typeof de>;
 
-const dicts: Record<Lang, Dict> = { de, ja, uk };
+const dicts: Record<Lang, Dict> = { de, ja, uk, en };
 
 function lookup(dict: Dict, key: string): string | undefined {
   let node: string | Dict | undefined = dict;
@@ -42,6 +43,13 @@ export function translate(
 /** その言語（またはドイツ語）にキーがあるか */
 export function hasMessage(lang: Lang, key: string): boolean {
   return lookup(dicts[lang], key) !== undefined || lookup(dicts[DEFAULT_LANG], key) !== undefined;
+}
+
+const LOCALES: Record<Lang, string> = { de: 'de-DE', ja: 'ja-JP', uk: 'uk-UA', en: 'en-US' };
+
+/** 点数などの数を、その言語の桁区切りで表す（de 25.000 / ja・en 25,000 / uk 25 000） */
+export function formatNumber(lang: Lang, n: number): string {
+  return n.toLocaleString(LOCALES[lang], { useGrouping: true });
 }
 
 /** テスト用：辞書の全キーを列挙する */

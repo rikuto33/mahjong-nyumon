@@ -10,7 +10,7 @@ import { Tile } from '../tile/Tile';
 
 /** 局の結果（和了・流局）と点数の増減 */
 export function HandResultView({ hand, onNext }: { hand: HandState; onNext: () => void }) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   const r = hand.result!;
   const name = (s: Seat) => t(`game.names.${s}` as MessageKey);
   const before = hand.scores.map((x, i) => x - r.deltas[i]);
@@ -66,12 +66,12 @@ export function HandResultView({ hand, onNext }: { hand: HandState; onNext: () =
                 {r.kind === 'draw' && r.reason === 'exhaustive' && (
                   <td className="muted">{r.tenpai[s] ? t('game.result.tenpai') : t('game.result.noten')}</td>
                 )}
-                <td className="num">{before[s].toLocaleString('de-DE')}</td>
+                <td className="num">{num(before[s])}</td>
                 <td className={`num ${r.deltas[s] > 0 ? 'ok' : r.deltas[s] < 0 ? 'ng' : ''}`}>
                   {r.deltas[s] > 0 ? '+' : ''}
-                  {r.deltas[s] !== 0 ? r.deltas[s].toLocaleString('de-DE') : '±0'}
+                  {r.deltas[s] !== 0 ? num(r.deltas[s]) : '±0'}
                 </td>
-                <td className="num strong">{hand.scores[s].toLocaleString('de-DE')}</td>
+                <td className="num strong">{num(hand.scores[s])}</td>
               </tr>
             ))}
           </tbody>

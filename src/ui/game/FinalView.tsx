@@ -4,7 +4,7 @@ import type { MessageKey } from '../../i18n/translate';
 
 /** 終局：順位と最終点数（ウマ・オカは使わない。SPEC §5.2） */
 export function FinalView({ match, onNewGame, onDone }: { match: MatchState; onNewGame: () => void; onDone: () => void }) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   return (
     <main className="screen">
       <h1>{t('game.final.title')}</h1>
@@ -14,7 +14,7 @@ export function FinalView({ match, onNewGame, onDone }: { match: MatchState; onN
           <li key={seat} className={seat === 0 ? 'me' : ''}>
             <span className="place">{t('game.final.place', { n: i + 1 })}</span>
             <span className="who">{t(`game.names.${seat}` as MessageKey)}</span>
-            <span className="num">{match.scores[seat].toLocaleString('de-DE')}</span>
+            <span className="num">{num(match.scores[seat])}</span>
           </li>
         ))}
       </ol>

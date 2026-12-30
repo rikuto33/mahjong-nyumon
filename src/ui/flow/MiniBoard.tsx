@@ -5,7 +5,7 @@ import type { MessageKey } from '../../i18n/translate';
 
 /** 段階 9：局・本場・親と点数だけの小さな表示 */
 export function MiniBoard({ match, scores, youSeat }: { match: Pick<MatchState, 'roundWind' | 'roundNumber' | 'honba' | 'dealer'>; scores: number[]; youSeat?: Seat }) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   // 親から順に（東・南・西・北）
   const order = [0, 1, 2, 3].map((i) => ((match.dealer + i) % 4) as Seat);
   return (
@@ -22,7 +22,7 @@ export function MiniBoard({ match, scores, youSeat }: { match: Pick<MatchState, 
               {i === 0 && ` (${t('flow.guided.dealer')})`}
               {youSeat === seat && ` · ${t('flow.guided.you')}`}
             </span>
-            <span className="num">{scores[seat].toLocaleString('de-DE')}</span>
+            <span className="num">{num(scores[seat])}</span>
           </li>
         ))}
       </ul>

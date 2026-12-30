@@ -16,7 +16,7 @@ type Props = {
 
 /** 和了画面。役が 1 つずつ現れる（雀魂の演出を参考に、CSS のアニメーションで） */
 export function WinResultView({ result, tsumo, hand, winTile }: Props) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   // 和了の音と、役が 1 つずつ出るたびの音
   useEffect(() => {
     play('win');
@@ -41,10 +41,10 @@ export function WinResultView({ result, tsumo, hand, winTile }: Props) {
   const p = result.payment;
   const payText =
     p.kind === 'ron'
-      ? t('result.payRon', { n: p.total.toLocaleString('de-DE') })
+      ? t('result.payRon', { n: num(p.total) })
       : p.kind === 'tsumoChild'
-        ? t('result.payTsumoChild', { d: p.dealer.toLocaleString('de-DE'), c: p.child.toLocaleString('de-DE') })
-        : t('result.payTsumoDealer', { e: p.each.toLocaleString('de-DE') });
+        ? t('result.payTsumoChild', { d: num(p.dealer), c: num(p.child) })
+        : t('result.payTsumoDealer', { e: num(p.each) });
 
   return (
     <section className="win-result" aria-live="polite">
@@ -70,7 +70,7 @@ export function WinResultView({ result, tsumo, hand, winTile }: Props) {
           {result.yakuman === 0 && `${t('result.han', { n: result.han })} · ${t('result.fu', { n: result.fu })}`}
           {limit && <strong> {limit}</strong>}
         </span>
-        <span className="win-points">{t('result.points', { n: result.basePoints.toLocaleString('de-DE') })}</span>
+        <span className="win-points">{t('result.points', { n: num(result.basePoints) })}</span>
       </div>
       <p className="win-pay" style={{ animationDelay: `${0.35 * rows.length + 0.2}s` }}>
         {payText}

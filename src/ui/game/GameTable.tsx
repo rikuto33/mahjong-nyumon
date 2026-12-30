@@ -95,7 +95,7 @@ function useTableSounds(hand: HandState) {
 }
 
 export function GameTable({ hand, lifted, canTap, onTap, marks = [], targets = [], actions, hint, topLeft, overlay, roles }: Props) {
-  const { t } = useI18n();
+  const { t, num } = useI18n();
   const me = hand.players[0];
   useTableSounds(hand);
   const dora = doraIndicators(hand);
@@ -152,7 +152,7 @@ export function GameTable({ hand, lifted, canTap, onTap, marks = [], targets = [
               <div key={seat} className={`seat seat-${seat} ${hand.turn === seat && hand.phase === 'turn' ? 'active' : ''}`}>
                 <div className={`seat-score ${p.riichi ? 'riichi' : ''}`}>
                   <span className={`seat-wind ${wind === 1 ? 'dealer' : ''}`}>{t(`table.wind${wind}` as MessageKey)}</span>
-                  <span>{hand.scores[seat].toLocaleString('de-DE')}</span>
+                  <span>{num(hand.scores[seat])}</span>
                   {p.riichi && <span className="riichi-stick" aria-label={t('actions.riichi')} />}
                 </div>
                 <River hand={hand} seat={seat} shine={shine} />

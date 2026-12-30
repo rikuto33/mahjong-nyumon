@@ -133,6 +133,9 @@ button {
   }
   .title-lang .segmented button {
     min-width: 0;
+    padding: 8px 9px;
+    font-size: 0.95rem;
+    white-space: nowrap;
   }
 }
 
